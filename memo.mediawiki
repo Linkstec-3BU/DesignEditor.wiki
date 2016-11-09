@@ -1,0 +1,37 @@
+
+http://www.eclipse.org/gef/downloads/index.php
+[http://www.eclipse.org/gef/download.php?file=/tools/gef/downloads/drops/gef4/4.0.0/R201606082015/GEF4-Update-4.0.0.zip GEF4  4.0.0 (2016/06/08)]
+
+
+
+JavaFX
+*
+http://www.oracle.com/technetwork/java/javafxscenebuilder-1x-archive-2199384.html
+「http://download.oracle.com/otn-pub/java/javafx_scenebuilder/2.0-b20/javafx_scenebuilder-2_0-windows.msi javafx_scenebuilder-2_0-windows.msi」
+
+*
+http://download.eclipse.org/efxclipse/updates-released/2.4.0/site
+
+*
+http://nobotta.dazoo.ne.jp/blog/wp-content/uploads/2015/05/a.png
+
+
+
+*example
+https://github.com/eclipse/gef/wiki#user-documentation
+https://codezine.jp/article/detail/40
+
+
+■interdevelop-designer
+https://www.x-rad.jp/wp-content/uploads/2015/04/xRAD20150424Fujitsu.pdf
+https://www.fujitsu.com/jp/group/fmcs/documents/solutions/purpose/interdevelop-designer/interdevelop-designer-catalog.pdf
+
+■
+
+ドメイン
+エンティティ
+
+
+■ツール
+　・前提
+　　DB設計が完了したこと。
