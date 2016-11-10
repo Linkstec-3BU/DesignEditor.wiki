@@ -40,3 +40,5 @@ https://www.fujitsu.com/jp/group/fmcs/documents/solutions/purpose/interdevelop-d
 *拡張ポイント：
 **http://lizhensan.iteye.com/blog/1126690
 **http://www.ibm.com/developerworks/cn/opensource/os-cn-ecl-menuext/
+*JavaFx　プラグイン配置
+**https://wiki.eclipse.org/Efxclipse/Tutorials/Tutorial2
