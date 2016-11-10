@@ -35,3 +35,7 @@ https://www.fujitsu.com/jp/group/fmcs/documents/solutions/purpose/interdevelop-d
 ■ツール
 　・前提
 　　DB設計が完了したこと。
+
+■プラグイン開発相関
+*拡張ポイント：
+　　　　http://lizhensan.iteye.com/blog/1126690
