@@ -38,5 +38,5 @@ https://www.fujitsu.com/jp/group/fmcs/documents/solutions/purpose/interdevelop-d
 
 ■プラグイン開発相関
 *拡張ポイント：
-　　　　http://lizhensan.iteye.com/blog/1126690
-　　　　http://www.ibm.com/developerworks/cn/opensource/os-cn-ecl-menuext/
+**http://lizhensan.iteye.com/blog/1126690
+**http://www.ibm.com/developerworks/cn/opensource/os-cn-ecl-menuext/
