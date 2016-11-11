@@ -1,4 +1,6 @@
-==機能定義==
+=機能定義=
+
+==初期数据做成==
 ===初期辞書(Dictionary)の作成===
 *グローバル変数(GrobalVariable)
 *業務概念名(設計に利用するものだけでよい)(BusinessVariable)
@@ -15,6 +17,7 @@
 *表(DBTable)
 *表字段(DBTableColumn)
 
+==设计Editor==
 ===クラス設計エディターの作成(classDE=ClassDesignEditor)===
 *クラス名
 *パッケージ
@@ -27,7 +30,7 @@
 *戻り値
 
 
-
+==设计Editor的动作==
 ===MDE上で右クリック===
 *空Brock追加 
 *Brock削除 
@@ -47,6 +50,8 @@
 *任意の列にダブルクリックすると、該当Brockの編集画面を開く
 *制御Brockなら、すべで制御情報の編集画面を開く
 
+
+==设计Editor的界面设计==
 ===Brock編集画面===
 ====条件分岐Brock====
 ====繰り返しBrock====
