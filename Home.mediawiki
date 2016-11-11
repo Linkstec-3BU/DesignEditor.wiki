@@ -1,18 +1,27 @@
 ==機能定義==
-===初期辞書の作成===
-*グローバル変数
-*業務概念名(設計に利用するものだけでよい)
-*画面項目名
-*DB項目名
+===初期辞書(Dictionary)の作成===
+*グローバル変数(GrobalVariable)
+*業務概念名(設計に利用するものだけでよい)(BusinessVariable)
+===画面元素一览(WebPages)の作成===
+*画面(WebPage)
+*画面项目(WebPageColumn)
 
 
-===クラス設計エディターの作成(CDE=ClassDesignEditor)===
+===IFファイル一览(IFFiles)の作成===
+*IFファイル(IFFile)
+*IFファイル项目(IFFileColumn)
+
+===DB项目一览(DBTables)の作成===
+*表(DBTable)
+*表字段(DBTableColumn)
+
+===クラス設計エディターの作成(classDE=ClassDesignEditor)===
 *クラス名
 *パッケージ
 *Filed
 
 
-===メソッド設計エディターの作成(MDE=MethodDesignEditor)===
+===メソッド設計エディターの作成(methodDE=MethodDesignEditor)===
 *メソッド名
 *パラメータ
 *戻り値
