@@ -36,8 +36,16 @@
 *Brock削除 
 *制御Brock追加 
 **条件分岐Brock追加(if..else if)文) 
+***if Block
+***else if Block (可重复追加)
+***else Block
 **繰り返しBrock追加(for-each文) 
-**例外処理Brock追加(try..catch..finally文) 
+**例外処理Brock追加(try..catch..finally文)
+***try Block
+***catch Block (可重复追加)
+***finally Block
+
+
 *演算Brock追加 
 **変数宣言Brock追加 
 **計算式Brock追加 
