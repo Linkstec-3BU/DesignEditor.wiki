@@ -31,7 +31,7 @@
 *【export to DB】做完之后，DB里面的表就做成了。
 
 
-==使用和Debug代码（DesignEditor）==
+==使用DesignEditor和Debug代码==
 *双击Plugin.xml文件
 *在【overview】sheet里面点击【Launch an Eclipse application in Debug mode】
 *这样我们的代码就被跑起来了。
