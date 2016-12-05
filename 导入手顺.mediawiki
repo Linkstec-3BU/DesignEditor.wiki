@@ -1,0 +1,25 @@
+==需要安装的软件==
+*Eclipse  Neon.1a Release (4.6.1)
+*Java 1.8
+*WAMP(主要是为了安装和管理Mysql方便)  wampserver3.0.4_x64_apache2.4.18_mysql5.7.11_php5.6.19-7.0.4.exe
+
+==DB的数据库做成==
+*designeditor数据库做成（选utf8-bin字符集）
+*新建一个用户   用户名和密码是 ：lkg/lkg
+
+==安装ermaster==
+*打开Eclipse
+*点  help -> install New Software -> Add   然后输入如下内容
+** Name  ：ermaster 
+** Location： http://ermaster.sourceforge.net/update-site/
+*一路点下一步，然后重启Eclipse就安装结束
+
+==designeditor代码导入==
+
+
+==使用ermaster==
+*打开Eclipse
+*点  help -> install New Software -> Add   然后输入如下内容
+** Name  ：ermaster 
+** Location： http://ermaster.sourceforge.net/update-site/
+
