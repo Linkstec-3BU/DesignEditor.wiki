@@ -15,11 +15,28 @@
 *一路点下一步，然后重启Eclipse就安装结束
 
 ==designeditor代码导入==
+*通过Git的方式导入代码
+*URL  https://github.com/Linkstec-3BU/DesignEditor.git
+*导入成功之后Eclipse里面将有DesignEditor工程，并且都是编译通过的
 
-
-==使用ermaster==
+==安装ermaster==
 *打开Eclipse
 *点  help -> install New Software -> Add   然后输入如下内容
 ** Name  ：ermaster 
 ** Location： http://ermaster.sourceforge.net/update-site/
+
+==使用ermaster==
+*打开DesignEditor工程里面的 db_design.erm文件，就会生成ER图（我们之前的设计）
+*然后ermaster的工具栏有一个【export to DB】的按钮，点开，然后设置DB的URL，用户名，数据库名就好了,然后一路Next
+*【export to DB】做完之后，DB里面的表就做成了。
+
+
+==使用和Debug代码（DesignEditor）==
+*双击Plugin.xml文件
+*在【overview】sheet里面点击【Launch an Eclipse application in Debug mode】
+*这样我们的代码就被跑起来了。
+*然后任意在新跑起来的Eclipse instance里面新建一个Java工程，然后在任意位置【new-> other -> DesignEditor】然后能生成一个de扩展名的文件
+*然后双击 de文件，就能新规Class和Method，以及在method里面做设计了。
+*目前只实现了一点，新规一个Block（类似代码中的一行），新规一个结构代码块，比如if-else块，while块， try-catch块等等。
+*现在的问题是怎么继续往下面添加表达式。。。 还没有想好
 
